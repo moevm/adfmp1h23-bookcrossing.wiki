@@ -44,3 +44,6 @@
 
 Альтернативный сценарий: Пользователь ранее не давал согласия на предоставление геопозиции, тогда появится модальное окно
 с запросом получения геопозиции пользователя при использовании приложения.
+
+## [Макет](https://drive.google.com/drive/folders/1xfEwKeGoPg7joHTsghI44RHgCwiLHQD6)
+![Books_ui drawio_version2](https://user-images.githubusercontent.com/54900460/219962654-83b8577c-46a1-43d8-aab1-2d27c909442f.png)
